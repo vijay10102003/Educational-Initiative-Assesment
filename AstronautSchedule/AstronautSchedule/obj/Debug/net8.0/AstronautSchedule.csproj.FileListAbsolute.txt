@@ -1,0 +1,14 @@
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\bin\Debug\net8.0\AstronautSchedule.exe
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\bin\Debug\net8.0\AstronautSchedule.deps.json
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\bin\Debug\net8.0\AstronautSchedule.runtimeconfig.json
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\bin\Debug\net8.0\AstronautSchedule.dll
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\bin\Debug\net8.0\AstronautSchedule.pdb
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.AssemblyInfoInputs.cache
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.AssemblyInfo.cs
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.csproj.CoreCompileInputs.cache
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.dll
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\refint\AstronautSchedule.dll
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.pdb
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\AstronautSchedule.genruntimeconfig.cache
+C:\Users\vijay\source\repos\AstronautSchedule\AstronautSchedule\obj\Debug\net8.0\ref\AstronautSchedule.dll

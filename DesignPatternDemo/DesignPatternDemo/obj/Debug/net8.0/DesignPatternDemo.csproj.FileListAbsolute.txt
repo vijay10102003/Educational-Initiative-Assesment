@@ -1,0 +1,14 @@
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\bin\Debug\net8.0\DesignPatternDemo.exe
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\bin\Debug\net8.0\DesignPatternDemo.deps.json
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\bin\Debug\net8.0\DesignPatternDemo.runtimeconfig.json
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\bin\Debug\net8.0\DesignPatternDemo.dll
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\bin\Debug\net8.0\DesignPatternDemo.pdb
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.AssemblyInfoInputs.cache
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.AssemblyInfo.cs
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.csproj.CoreCompileInputs.cache
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.dll
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\refint\DesignPatternDemo.dll
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.pdb
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\DesignPatternDemo.genruntimeconfig.cache
+C:\Users\vijay\source\repos\DesignPatternDemo\DesignPatternDemo\obj\Debug\net8.0\ref\DesignPatternDemo.dll

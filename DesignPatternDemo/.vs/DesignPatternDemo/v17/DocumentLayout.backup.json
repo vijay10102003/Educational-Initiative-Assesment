@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\structural\\decoratorpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\structural\\decoratorpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\structural\\adapterpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\structural\\adapterpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\creational\\singletonpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\creational\\singletonpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\creational\\factorypattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\creational\\factorypattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\behavioral\\observerpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\behavioral\\observerpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\behavioral\\commandpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\behavioral\\commandpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|c:\\users\\vijay\\source\\repos\\designpatterndemo\\designpatterndemo\\designpatterndemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{985D0AED-6C1E-44F1-8244-D4645BB065FC}|DesignPatternDemo\\DesignPatternDemo.csproj|solutionrelative:designpatterndemo\\designpatterndemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DecoratorPattern.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Structural\\DecoratorPattern.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Structural\\DecoratorPattern.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Structural\\DecoratorPattern.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Structural\\DecoratorPattern.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:43:08.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdapterPattern.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Structural\\AdapterPattern.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Structural\\AdapterPattern.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Structural\\AdapterPattern.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Structural\\AdapterPattern.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:42:52.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SingletonPattern.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Creational\\SingletonPattern.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Creational\\SingletonPattern.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Creational\\SingletonPattern.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Creational\\SingletonPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:42:27.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FactoryPattern.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Creational\\FactoryPattern.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Creational\\FactoryPattern.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Creational\\FactoryPattern.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Creational\\FactoryPattern.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:42:08.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DesignPatternDemo",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\DesignPatternDemo.csproj",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\DesignPatternDemo.csproj",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\DesignPatternDemo.csproj*",
+              "RelativeToolTip": "DesignPatternDemo\\DesignPatternDemo.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T13:41:03.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ObserverPattern.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Behavioral\\ObserverPattern.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Behavioral\\ObserverPattern.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Behavioral\\ObserverPattern.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Behavioral\\ObserverPattern.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:40:57.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommandPattern.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Behavioral\\CommandPattern.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Behavioral\\CommandPattern.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Behavioral\\CommandPattern.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Behavioral\\CommandPattern.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:40:30.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Program.cs",
+              "RelativeDocumentMoniker": "DesignPatternDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\vijay\\source\\repos\\DesignPatternDemo\\DesignPatternDemo\\Program.cs",
+              "RelativeToolTip": "DesignPatternDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:38:58.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
